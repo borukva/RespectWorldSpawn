@@ -8,7 +8,7 @@ import net.minecraft.world.GameRules;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public class RespectWorldSpawn implements ModInitializer {
+public class ModInit implements ModInitializer {
 	public static final String MOD_ID = "respectworldspawn";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
