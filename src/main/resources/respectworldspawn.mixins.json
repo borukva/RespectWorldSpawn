@@ -3,7 +3,8 @@
   "package": "com.rikaisan.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": [
-    "ServerPlayerEntityMixin"
+    "ServerPlayerEntityMixin",
+    "SpawnLocatingMixin"
   ],
   "injectors": {
     "defaultRequire": 1
